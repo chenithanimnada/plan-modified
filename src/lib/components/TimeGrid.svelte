@@ -523,8 +523,8 @@
   .dh:hover { background: var(--hover); }
   .dn { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
   .dd { font-size: 18px; font-weight: 600; line-height: 28px; min-width: 28px; border-radius: 14px; color: var(--text); }
-  .dh.today .dn { color: var(--accent); }
-  .dh.today .dd { background: var(--accent); color: var(--accent-fg); }
+  .dh.today .dn { color: var(--text); }
+  .dh.today .dd { background: var(--now); color: #ffffff; font-weight: 700; }
 
   .ad { border-top: 1px solid var(--border); }
   .ad-label { display: flex; align-items: flex-end; justify-content: flex-end; padding: 0 var(--s2) 4px 0; }
@@ -535,7 +535,7 @@
   .chip {
     --bgc: color-mix(in srgb, var(--c) 22%, var(--surface));
     z-index: 1; margin: 3px 2px 0 2px; height: 20px; display: flex; align-items: center; gap: 6px;
-    padding: 0 8px; border-radius: 5px; background: var(--bgc);
+    padding: 0 8px; border-radius: 6px; background: var(--bgc);
     color: color-mix(in srgb, var(--c) 60%, var(--text)); font-size: 12px; font-weight: 600;
     min-width: 0;
   }
@@ -570,10 +570,11 @@
   .ev {
     --bgc: color-mix(in srgb, var(--c) 18%, var(--surface));
     position: absolute; z-index: 2; display: flex; gap: 6px; align-items: flex-start;
-    padding: 3px 6px 3px 8px; border-radius: 6px; background: var(--bgc); overflow: hidden;
+    padding: 3px 6px 3px 8px; border-radius: 7px; background: var(--bgc); overflow: hidden;
     color: color-mix(in srgb, var(--c) 55%, var(--text)); min-width: 0;
-    box-shadow: inset 3px 0 0 var(--c), var(--sh-1);
+    box-shadow: inset 4px 0 0 var(--c), var(--sh-1);
   }
+  .ev:has(.cb) { background: color-mix(in srgb, var(--c) 12%, var(--surface)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 70%, transparent); }
   .ev:hover { background: color-mix(in srgb, var(--c) 26%, var(--surface)); }
   .ev.sel { box-shadow: inset 3px 0 0 var(--c), 0 0 0 2px var(--c); z-index: 4; }
   .ev.ghost { opacity: 0.3; }
@@ -595,7 +596,7 @@
 
   .cb {
     flex: none; width: 14px; height: 14px; margin-top: 1px; padding: 0; display: grid; place-items: center;
-    border-radius: 50%; border: 1.5px solid var(--c); background: transparent; color: var(--accent-fg); z-index: 4;
+    border-radius: 4px; border: 1.5px solid var(--c); background: transparent; color: var(--accent-fg); z-index: 4;
   }
   .cb.on { background: var(--c); }
   .cb:hover { background: color-mix(in srgb, var(--c) 30%, transparent); }
